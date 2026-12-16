@@ -1,0 +1,6 @@
+{
+  "name": "ইরিনা — অফলাইন ভয়েস অ্যাসিস্ট্যান্ট",
+  "description": "একবার পারমিশন দিয়ে হেই ইরিনা বললেই চালু হওয়া ও সব মোবাইল কমান্ড পালনকারী ভয়েস অ্যাসিস্ট্যান্ট।",
+  "requestFramePermissions": ["microphone", "camera", "geolocation"],
+  "majorCapabilities": []
+}
